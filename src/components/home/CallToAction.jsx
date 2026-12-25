@@ -9,7 +9,6 @@ const CallToAction = () => {
       <div className="max-w-4xl mx-auto text-center px-6 relative">
         <div className="inline-flex items-center gap-3 bg-[#F97316]/10 text-[#F97316] px-6 py-3 rounded-full mb-6">
           <span className="text-2xl">🏗️</span>
-          
           <span className="font-semibold tracking-wider">NEXT PROJECT STARTS HERE</span>
         </div>
 
