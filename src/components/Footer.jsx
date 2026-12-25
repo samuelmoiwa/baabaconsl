@@ -33,9 +33,11 @@ const Footer = () => {
 
           {/* Column 2: Quick Links */}
           <div>
+
             <h3 className="text-white font-semibold text-lg mb-6">Quick Links</h3>
             <ul className="space-y-3.5 text-gray-400">
               <li><a href="/" className="hover:text-white transition-colors">Home</a></li>
+              
               <li><a href="/about" className="hover:text-white transition-colors">About Us</a></li>
               <li><a href="/services" className="hover:text-white transition-colors">Our Services</a></li>
               <li><a href="/projects" className="hover:text-white transition-colors">Projects</a></li>
